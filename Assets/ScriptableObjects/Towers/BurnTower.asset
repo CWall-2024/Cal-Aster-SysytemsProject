@@ -12,14 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 963b3362e8c2db245af80a4cf3f7af2c, type: 3}
   m_Name: BurnTower
   m_EditorClassIdentifier: Assembly-CSharp::TowerData
-  displayName: flame throwmer
+  displayName: Flame Throwmer
   prefab: {fileID: 9215399825038353361, guid: c8341e1a48cc95740bdaeeda9d6509b4, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
   cost: 250
   sellValue: 100
-  range: 2
+  range: 3
   fireRate: 4
-  damage: 0
+  damage: 5
   projectileSpeed: 6
   targetMode: 2
   effectType: 5
@@ -39,8 +39,8 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 100
-    damageBonus: 0
+    upgradeCost: 150
+    damageBonus: 1
     rangeBonus: 1
     fireRateBonus: 2
     splashDamageBonus: 0
