@@ -16,10 +16,10 @@ MonoBehaviour:
   prefab: {fileID: 9215399825038353361, guid: c8341e1a48cc95740bdaeeda9d6509b4, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
   cost: 250
-  sellValue: 100
+  sellValue: 125
   range: 3
   fireRate: 4
-  damage: 5
+  damage: 7
   projectileSpeed: 6
   targetMode: 2
   effectType: 5

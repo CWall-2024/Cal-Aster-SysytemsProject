@@ -15,8 +15,8 @@ MonoBehaviour:
   displayName: Regular Guy
   prefab: {fileID: 9215399825038353361, guid: acd9e56f72583bf46b60868e217283ef, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 50
-  sellValue: 25
+  cost: 75
+  sellValue: 40
   range: 4
   fireRate: 5
   damage: 5
